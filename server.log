@@ -1,0 +1,11 @@
+INFO:     Started server process [14784]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54012 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61928 - "GET /api/plots HTTP/1.1" 200 OK
+2026-07-05 08:54:00,903 [INFO] backend.api.routes: Training stage estimator with 5 samples, labels={'Harvest'}
+2026-07-05 08:54:00,905 [INFO] backend.api.routes: Stage estimator train result: {'accuracy': 1.0, 'n_classes': 1, 'warning': 'single_class'}
+INFO:     127.0.0.1:59896 - "POST /api/advisory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64197 - "POST /api/advisory HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59737 - "GET /api/metrics HTTP/1.1" 200 OK
